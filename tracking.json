@@ -1,5 +1,5 @@
 {
-  "endpoint": "",
+  "endpoint": "https://script.google.com/a/macros/paruluniversity.ac.in/s/AKfycbzpQaWqTLBu_yDS3vyNxcNJfutO8VS6OTrFWWNg5uEvgy97m--V0SFYrTZekkThfDda/exec",
   "unitId": "unit1",
   "unitName": "Unit 1: Introduction to NLP in Healthcare",
   "sectionWord": "topic",
@@ -9,5 +9,5 @@
   "minReadSeconds": 90,
   "lockSections": true,
   "idleSeconds": 90,
-  "reviewKey": "change-this-key"
+  "reviewKey": "Admin-NLP-Review"
 }
